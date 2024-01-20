@@ -7,3 +7,13 @@ If you are looking for extra help setting up your server, check out the guide I 
 If you are looking to run the server without Docker check out this guide:
 
 - https://tice.tips/gaming/palworld-server/
+
+## Starting the server
+
+use `docker compose up -d` to start the server in the background
+
+## Stopping the server
+
+use `docker compose down` to stop the server
+
+use `docker compose down --rmi all` to stop the server and remove the docker image from your computer
