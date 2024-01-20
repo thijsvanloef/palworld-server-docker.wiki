@@ -1,4 +1,4 @@
-# Welcome to the palworld-server-docker wiki!
+## Welcome to the palworld-server-docker wiki!
 
 If you are looking for extra help setting up your server, check out the guide I wrote: 
 
