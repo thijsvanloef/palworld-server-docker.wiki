@@ -1,3 +1,9 @@
+## XBox GamePass players unable to join
+
+At the moment, Xbox Gamepass/Xbox Console players will not be able to join a dedicated server.
+
+They will need to join players using the invite code and are limited to sessions of 4 players max.
+
 ## [S_API FAIL]
 
 The server will sometimes output the following error:
