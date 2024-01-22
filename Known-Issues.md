@@ -22,3 +22,9 @@ This means that the server is up and running, if you still can't connect to it, 
 
 * Firewall settings, make sure that you allow port 8211/udp and 27015/udp through your firewall
 * Make sure you've correctly port forwarded your 8211/udp 27015/udp
+
+## FAQ
+
+A useful FAQ that gets updated regularly:
+
+https://gist.github.com/Toakan/3c78a577c21a21fcc5fa917f3021d70e#file-palworld-server-faq-community-md
