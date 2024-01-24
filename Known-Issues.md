@@ -1,3 +1,13 @@
+## Broadcast command can only send 1 word
+
+When using Broadcast among RCON's functions, only one word is transmitted.
+
+As an example, if I use:
+
+`docker exec -it palworld-server rcon-cli Broadcast "Hello world"`
+
+only Hello is transmitted.
+
 ## XBox GamePass players unable to join
 
 At the moment, Xbox Gamepass/Xbox Console players will not be able to join a dedicated server.
