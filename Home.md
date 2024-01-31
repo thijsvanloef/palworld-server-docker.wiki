@@ -19,6 +19,6 @@ use `docker compose up -d` to start the server in the background
 
 ## Stopping the server
 
-use `docker compose down` to stop the server
+use `docker compose stop` to stop the server
 
-use `docker compose down --rmi all` to stop the server and remove the docker image from your computer
+use `docker compose down --rmi all` to stop and remove the server and remove the docker image from your computer
